@@ -1,0 +1,7 @@
+# vercel.json для конфигурации проекта на Vercel
+
+{
+  "buildCommand": "next build",
+  "outputDirectory": ".next",
+  "framework": "nextjs"
+}
